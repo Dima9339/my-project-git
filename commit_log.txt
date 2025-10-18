@@ -1,0 +1,11 @@
+commit 917de3820a79f737fef43e6a451ae0a2750fddd5
+Author: Dima9339 <crash3948@gmail.com>
+Date:   Sat Oct 18 14:47:17 2025 +0500
+
+    Добавлен файл для логов коммитов
+
+commit e81c3438138ae35b1b43f0a3fcecc4d32e61b6b8
+Author: Dima9339 <crash3948@gmail.com>
+Date:   Sat Oct 18 14:46:35 2025 +0500
+
+    Добавлен основной файл проекта
